@@ -30,8 +30,12 @@ import {
 const MIN_PROMPTS = 1
 const RAIL_FRACTION = 0.2
 const MIN_NODE_GAP = 18
+// The app portals its dialogs to <body> at z-index 50 + layer*10 (model picker, palette, confirm…),
+// and the composer dock sits at z-[70]. The timeline is wrapped in "relative isolate", so it forms its
+// own stacking context at z-index auto: anything above 0 already floats over the conversation.
+// Stay below 50 so open dialogs and the composer cover the rail instead of the other way round.
 const CSS = `
-.ocpn-host { position:fixed; inset:0; pointer-events:none; z-index:120; }
+.ocpn-host { position:fixed; inset:0; pointer-events:none; z-index:40; }
 .ocpn-rail {
   position:fixed; width:22px; pointer-events:auto; touch-action:none;
   display:flex; justify-content:center; user-select:none; -webkit-user-select:none;
