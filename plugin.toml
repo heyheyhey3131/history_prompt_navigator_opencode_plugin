@@ -1,0 +1,31 @@
+#:schema ./node_modules/@opencode/plugin/gui-experimental/plugin.schema.json
+id = "prompt-nav-rail"
+name = "Prompt Navigator"
+version = "2.1.1"
+contract = "1.15"
+description = "Codex/Antigravity-style prompt navigation rail for the session timeline."
+entry = "gui-experimental.js"
+license = "MIT"
+capabilities = ["process"]
+
+[[stores]]
+name = "enabled"
+scope = "global"
+
+[[stores]]
+name = "side"
+scope = "global"
+
+[[settings_search]]
+id = "prompt-nav-enabled"
+page = "prompt-nav-rail"
+title = "显示提示词导航轨道"
+description = "启用或关闭会话对话区边缘的提示词导航轨道"
+keywords = "prompt nav rail timeline navigation dots 提示词 导航 轨道"
+
+[[settings_search]]
+id = "prompt-nav-side"
+page = "prompt-nav-rail"
+title = "轨道停靠位置"
+description = "选择提示词导航轨道停靠在对话区左侧或右侧"
+keywords = "prompt nav rail side left right 左侧 右侧 位置 停靠"

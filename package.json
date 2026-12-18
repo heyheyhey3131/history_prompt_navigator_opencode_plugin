@@ -6,17 +6,22 @@
   "license": "MIT",
   "exports": {
     ".": "./index.ts",
-    "./gui-experimental": "./dist/gui-experimental.cjs"
+    "./gui-experimental": "./plugin.toml"
   },
   "files": [
     "index.ts",
+    "plugin.toml",
+    "gui-experimental.js",
+    "pane-worker.js",
+    "pane-probe.cs",
+    "pane-probe.exe",
     "gui.tsx",
     "nav.mjs",
     "dist",
     "README.md"
   ],
   "scripts": {
-    "test": "node --test nav.test.mjs",
+    "test": "node --test nav.test.mjs pane-worker.test.mjs",
     "build": "vite build"
   },
   "keywords": [
